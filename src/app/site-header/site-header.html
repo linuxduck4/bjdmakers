@@ -1,0 +1,15 @@
+<div class="header">
+	<div class="left">
+		<div class="title">BJD Makers</div>
+		<div class="navigation">
+			<button matButton [routerLink]="['']">Home</button>
+			<button matButton [routerLink]="['/about']">About</button>
+			<button matButton [routerLink]="['/rules']">Rules</button>
+		</div>
+	</div>
+	<div class="right">
+		<div class="toggle">
+			<mat-slide-toggle [ngModel]="theme() === 'dark'" (click)="toggleTheme()">Dark Mode</mat-slide-toggle>
+		</div>
+	</div>
+</div>

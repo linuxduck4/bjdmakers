@@ -1,0 +1,29 @@
+body {
+	padding: 0;
+	margin: 0;
+}
+
+.container {
+    padding: 0;
+    margin: 0;
+
+    .page-container {
+        padding: 10px 30px;
+    }
+}
+
+/* For tablets in portrait orientation and small laptops */
+@media screen and (max-width: 1024px) {
+    .container {
+        padding: 0;
+        margin: 0;
+    }
+}
+
+/* For mobile devices */
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 0;
+        margin: 0;
+    }
+}
