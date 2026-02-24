@@ -1,0 +1,9 @@
+.join-container {
+	display: flex;
+	flex-direction: column;
+
+	.join-header {
+		margin-left: 20px;
+		font-size: 36px;
+	}
+}

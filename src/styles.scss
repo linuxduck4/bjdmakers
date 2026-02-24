@@ -30,13 +30,6 @@ body {
   background-color: var(--mat-sys-surface);
   color: var(--mat-sys-on-surface);
   font: var(--mat-sys-body-medium);
-
-  // Reset the user agent margin.
   margin: 0;
-  height: 100%;
-  background-image: url(/images/bjd-hand-2.png);
-  background-repeat: no-repeat;
-  background-size: 20%;
-  background-position: bottom 50px right 100px;
 }
 /* You can add global styles to this file, and also import other style files */

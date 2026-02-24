@@ -29,6 +29,35 @@ export class SiteHeader {
       'color-scheme',
       colorScheme
     );
+    console.log(document.body.style);
+    if (this.theme() === 'dark') {
+      this._renderer.setProperty(
+        document.body.style,
+        'backgroundImage',
+        'url(/images/bjd-hand-2.png)'
+      );
+      this._renderer.setProperty(
+        document.body.style,
+        'backgroundRepeat',
+        'no-repeat'
+      );
+      this._renderer.setProperty(
+        document.body.style,
+        'backgroundPosition',
+        'bottom 50px right 100px'
+      );
+      this._renderer.setProperty(
+        document.body.style,
+        'backgroundSize',
+        '20%'
+      );
+    } else {
+      this._renderer.setProperty(
+        document.body.style,
+        'backgroundBlendMode',
+        'difference'
+      );
+    }
   }
 
   toggleTheme(): void {
